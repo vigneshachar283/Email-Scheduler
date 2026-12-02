@@ -1,6 +1,5 @@
 # Email Job Scheduler
 
-
 full-stack email scheduling application built with **Next.js, Express, PostgreSQL, Redis, BullMQ, Prisma, and Google OAuth**.
 
 The application allows users to sign in with Google, create email campaigns, schedule emails for future delivery, upload recipient lists, and track scheduled and sent emails from a dashboard.
