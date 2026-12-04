@@ -5,6 +5,7 @@ import { issueAppToken, requireAuth } from "../middleware/auth";
 export const authRouter = Router();
 
 
+
 authRouter.get(
   "/google",
   passport.authenticate("google", {
